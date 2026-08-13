@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 
 export default function SolucionesPage() {
   return (
-    <div className="py-14 sm:py-20">
+    <div className="py-10 sm:py-20">
       <Container>
         <SectionHeading
           eyebrow="Soluciones"
@@ -22,7 +22,7 @@ export default function SolucionesPage() {
           description="No partimos del catálogo, partimos de tu problema. Elige la situación que más se parece a la tuya y te mostramos cómo la resolvemos."
         />
 
-        <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-8 grid grid-cols-2 gap-3 sm:mt-10 sm:gap-4 lg:grid-cols-3">
           {soluciones.map((solucion) => (
             <SolutionCard key={solucion.slug} solucion={solucion} />
           ))}

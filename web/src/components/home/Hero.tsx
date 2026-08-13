@@ -17,21 +17,21 @@ export function Hero() {
         <div className="absolute -right-16 top-1/3 h-72 w-72 rounded-full bg-gold/15 blur-3xl" />
       </div>
 
-      <Container className="grid items-center gap-12 py-16 sm:py-20 lg:grid-cols-[1.1fr_0.9fr] lg:py-28">
+      <Container className="grid items-center gap-10 py-10 sm:py-20 lg:grid-cols-[1.1fr_0.9fr] lg:gap-12 lg:py-28">
         <div>
-          <p className="mb-5 inline-flex items-center gap-2 rounded-full border border-forest/15 bg-white/50 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.14em] text-brand-green">
+          <p className="mb-4 inline-flex items-center gap-2 rounded-full border border-forest/15 bg-white/50 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.1em] text-brand-green sm:mb-5 sm:tracking-[0.14em]">
             Centro de soluciones agrícolas · Medellín
           </p>
-          <h1 className="font-heading text-4xl font-extrabold leading-[1.08] text-forest sm:text-5xl lg:text-[3.4rem]">
+          <h1 className="font-heading text-[2.15rem] font-extrabold leading-[1.1] text-forest sm:text-5xl lg:text-[3.4rem]">
             Lo que tu cultivo necesita,{" "}
             <span className="text-brand-green">nosotros lo conseguimos.</span>
           </h1>
-          <p className="mt-6 max-w-xl text-lg leading-relaxed text-forest/70">
+          <p className="mt-5 max-w-xl text-base leading-relaxed text-forest/70 sm:mt-6 sm:text-lg">
             Encuentra la solución adecuada para tu cultivo con asesoría, múltiples
             marcas y opciones desde una unidad hasta compras por volumen.
           </p>
 
-          <div className="mt-9 flex flex-col gap-3 sm:flex-row">
+          <div className="mt-7 flex flex-col gap-3 sm:mt-9 sm:flex-row">
             <Button href={buildWhatsAppLink()} icon="whatsapp" external>
               Hablar con un asesor por WhatsApp
             </Button>
@@ -40,7 +40,7 @@ export function Hero() {
             </Button>
           </div>
 
-          <ul className="mt-9 flex flex-wrap gap-x-6 gap-y-2">
+          <ul className="mt-7 flex flex-wrap gap-x-6 gap-y-2 sm:mt-9">
             {PROOF_POINTS.map((point) => (
               <li key={point} className="flex items-center gap-2 text-sm font-semibold text-forest/70">
                 <CheckIcon className="h-4 w-4 text-brand-green" />
@@ -50,7 +50,7 @@ export function Hero() {
           </ul>
         </div>
 
-        <div className="relative">
+        <div className="relative hidden lg:block">
           <div className="relative overflow-hidden rounded-3xl bg-forest p-8 text-cream shadow-xl shadow-forest/15 sm:p-10">
             <div className="pointer-events-none absolute -right-10 -top-10 h-40 w-40 rounded-full bg-lime/25 blur-2xl" />
             <p className="text-xs font-bold uppercase tracking-[0.16em] text-lime-light">

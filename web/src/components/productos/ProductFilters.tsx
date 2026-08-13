@@ -5,10 +5,10 @@ import { categorias } from "@/lib/data/categorias";
 
 export function ProductFilters({ activeCategoria }: { activeCategoria?: string }) {
   return (
-    <div className="flex flex-wrap gap-2">
+    <div className="no-scrollbar -mx-5 flex gap-2 overflow-x-auto px-5 pb-1 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0 sm:pb-0">
       <Link
         href="/productos"
-        className={`rounded-full border px-4 py-2 text-sm font-semibold transition-colors ${
+        className={`shrink-0 whitespace-nowrap rounded-full border px-4 py-2 text-sm font-semibold transition-colors ${
           !activeCategoria
             ? "border-brand-green bg-brand-green text-cream"
             : "border-forest/15 text-forest/70 hover:border-brand-green/40"
@@ -20,7 +20,7 @@ export function ProductFilters({ activeCategoria }: { activeCategoria?: string }
         <Link
           key={categoria.slug}
           href={`/productos?categoria=${categoria.slug}`}
-          className={`rounded-full border px-4 py-2 text-sm font-semibold transition-colors ${
+          className={`shrink-0 whitespace-nowrap rounded-full border px-4 py-2 text-sm font-semibold transition-colors ${
             activeCategoria === categoria.slug
               ? "border-brand-green bg-brand-green text-cream"
               : "border-forest/15 text-forest/70 hover:border-brand-green/40"

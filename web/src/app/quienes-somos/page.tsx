@@ -23,7 +23,7 @@ const PERSONALIDAD = [
 
 export default function QuienesSomosPage() {
   return (
-    <div className="py-14 sm:py-20">
+    <div className="py-10 sm:py-20">
       <Container className="max-w-4xl">
         <SectionHeading eyebrow="Quiénes somos" title="Un aliado, no un mostrador" />
 
@@ -51,11 +51,11 @@ export default function QuienesSomosPage() {
           <h2 className="font-heading text-lg font-semibold text-forest">
             Cómo somos
           </h2>
-          <div className="mt-4 grid gap-3 sm:grid-cols-2">
+          <div className="mt-4 grid grid-cols-2 gap-2.5 sm:gap-3">
             {PERSONALIDAD.map((rasgo) => (
               <div
                 key={rasgo}
-                className="rounded-xl bg-forest px-5 py-4 text-sm font-medium text-cream/90"
+                className="rounded-xl bg-forest px-3.5 py-3 text-xs font-medium text-cream/90 sm:px-5 sm:py-4 sm:text-sm"
               >
                 {rasgo}
               </div>

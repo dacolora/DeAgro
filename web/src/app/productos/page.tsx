@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 
 export default function ProductosPage() {
   return (
-    <div className="py-14 sm:py-20">
+    <div className="py-10 sm:py-20">
       <Container>
         <ProductsCatalog />
       </Container>

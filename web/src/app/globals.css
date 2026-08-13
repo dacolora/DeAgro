@@ -50,3 +50,12 @@ h4 {
   background: var(--da-lime);
   color: var(--da-forest);
 }
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}

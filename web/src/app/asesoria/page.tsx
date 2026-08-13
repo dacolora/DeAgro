@@ -47,7 +47,7 @@ const PROCESO = [
 
 export default function AsesoriaPage() {
   return (
-    <div className="py-14 sm:py-20">
+    <div className="py-10 sm:py-20">
       <Container className="max-w-4xl">
         <SectionHeading
           eyebrow="Cómo trabajamos"

@@ -32,20 +32,20 @@ const REASONS = [
 
 export function WhyDeAgro() {
   return (
-    <section className="border-y border-forest/10 bg-forest/[0.03] py-16 sm:py-20">
+    <section className="border-y border-forest/10 bg-forest/[0.03] py-12 sm:py-20">
       <Container>
         <SectionHeading eyebrow="Nuestra manera de trabajar" title="Por qué DE AGRO" />
 
-        <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-5">
+        <div className="mt-8 grid grid-cols-2 gap-5 sm:mt-10 sm:gap-6 lg:grid-cols-5">
           {REASONS.map((reason) => (
-            <div key={reason.title} className="flex flex-col gap-3">
-              <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-brand-green/10 text-brand-green">
-                <reason.icon className="h-5 w-5" />
+            <div key={reason.title} className="flex flex-col gap-2.5 sm:gap-3">
+              <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-brand-green/10 text-brand-green sm:h-11 sm:w-11">
+                <reason.icon className="h-4 w-4 sm:h-5 sm:w-5" />
               </div>
-              <h3 className="font-heading text-base font-semibold text-forest">
+              <h3 className="font-heading text-sm font-semibold text-forest sm:text-base">
                 {reason.title}
               </h3>
-              <p className="text-sm leading-relaxed text-forest/65">{reason.detail}</p>
+              <p className="text-xs leading-relaxed text-forest/65 sm:text-sm">{reason.detail}</p>
             </div>
           ))}
         </div>

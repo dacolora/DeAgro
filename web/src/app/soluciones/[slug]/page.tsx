@@ -36,7 +36,7 @@ export default async function SolucionPage(props: PageProps<"/soluciones/[slug]"
   const whatsappHref = buildWhatsAppLink(solucion.whatsappContext);
 
   return (
-    <div className="py-14 sm:py-20">
+    <div className="py-10 sm:py-20">
       <Container className="max-w-4xl">
         <nav className="mb-6 flex items-center gap-1.5 text-xs font-semibold text-forest/50">
           <Link href="/soluciones" className="hover:text-brand-green">

@@ -39,7 +39,7 @@ export default async function ProductoPage(props: PageProps<"/productos/[slug]">
   );
 
   return (
-    <div className="py-14 sm:py-20">
+    <div className="py-10 sm:py-20">
       <Container className="max-w-4xl">
         <nav className="mb-6 flex flex-wrap items-center gap-1.5 text-xs font-semibold text-forest/50">
           <Link href="/productos" className="hover:text-brand-green">

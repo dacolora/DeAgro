@@ -8,7 +8,7 @@ import { withBasePath } from "@/lib/basePath";
 
 export function BrandsSection() {
   return (
-    <section className="border-y border-forest/10 bg-forest/[0.03] py-16 sm:py-20">
+    <section className="border-y border-forest/10 bg-forest/[0.03] py-12 sm:py-20">
       <Container>
         <SectionHeading
           eyebrow="Respaldo"
@@ -17,7 +17,7 @@ export function BrandsSection() {
         />
 
         {marcas.length > 0 ? (
-          <div className="mt-10 grid grid-cols-2 gap-6 sm:grid-cols-3 lg:grid-cols-6">
+          <div className="mt-8 grid grid-cols-2 gap-4 sm:mt-10 sm:grid-cols-3 sm:gap-6 lg:grid-cols-6">
             {marcas.map((marca) => (
               <div
                 key={marca.nombre}
@@ -34,7 +34,7 @@ export function BrandsSection() {
             ))}
           </div>
         ) : (
-          <div className="mt-10 flex flex-col items-center gap-4 rounded-2xl border border-dashed border-forest/20 bg-cream py-14 text-center">
+          <div className="mt-8 flex flex-col items-center gap-4 rounded-2xl border border-dashed border-forest/20 bg-cream px-5 py-10 text-center sm:mt-10 sm:py-14">
             <p className="max-w-md text-sm leading-relaxed text-forest/60">
               Estamos documentando nuestro portafolio de marcas aliadas para
               publicarlo aquí. Mientras tanto, cuéntanos qué marca buscas y te
