@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+:root {
+  /* DE AGRO brand tokens — extracted from Identidad Visual De Agro */
+  --da-cream: #fbf8ef;
+  --da-forest: #17341b;
+  --da-green: #186f22;
+  --da-green-dark: #12551a;
+  --da-lime: #6caa2e;
+  --da-lime-light: #8fc257;
+  --da-gold: #e8c546;
+  --da-gold-dark: #b6912a;
+
+  --background: var(--da-cream);
+  --foreground: var(--da-forest);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-cream: var(--da-cream);
+  --color-forest: var(--da-forest);
+  --color-brand-green: var(--da-green);
+  --color-brand-green-dark: var(--da-green-dark);
+  --color-lime: var(--da-lime);
+  --color-lime-light: var(--da-lime-light);
+  --color-gold: var(--da-gold);
+  --color-gold-dark: var(--da-gold-dark);
+
+  --font-heading: var(--font-poppins), var(--font-montserrat), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-montserrat), var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-open-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-heading);
+}
+
+::selection {
+  background: var(--da-lime);
+  color: var(--da-forest);
+}
